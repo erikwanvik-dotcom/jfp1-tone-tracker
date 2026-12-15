@@ -1,5 +1,5 @@
 // JFP-1 Tone Tracker – offline cache. Øk VERSION ved hver ny opplasting av index.html.
-const VERSION = 'jfp1-v1';
+const VERSION = 'jfp1-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

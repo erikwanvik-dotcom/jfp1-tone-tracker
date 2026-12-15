@@ -1,6 +1,6 @@
 {
   "name": "JFP-1 Tone Tracker",
-  "short_name": "JFP-1",
+  "short_name": "JFP-1 Tone Tracker",
   "description": "Preset library for the JFP-1 guitar preamp",
   "start_url": "./",
   "scope": "./",
